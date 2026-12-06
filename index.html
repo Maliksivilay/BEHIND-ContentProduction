@@ -256,9 +256,10 @@
 
     <div class="intro-image">
 
-        <img src="Woman-live-streaming-in-a-train-station.jpg"
-             alt="Woman live streaming in a train station"
-             data-lo-alt="ຮູບພາບປະກອບ">
+        <img src="media-production-team.jpg"
+             alt="Production team directing a camera shoot in the studio"
+             data-lo-alt="ທີມງານກຳລັງກຳກັບການຖ່າຍທຳໃນສະຕູດິໂອ"
+             width="678" height="452">
 
     </div>
 
@@ -668,7 +669,7 @@
      WORKS
 ========================== -->
 
-<section class="works" id="works">
+<section class="works" id="works" data-view="all">
 
     <div class="section-header">
 
@@ -720,6 +721,10 @@
             Graphic Design
         </button>
 
+        <button class="filter" data-filter="show" data-lo="ລາຍການ">
+            Shows
+        </button>
+
         <button class="filter" data-filter="event" data-lo="ອີເວັ້ນ">
             Events
         </button>
@@ -727,282 +732,1466 @@
     </div>
 
 
-    <!-- WORK GRID -->
+    <!-- =====================================================
+         WORK ZONES — แบ่งโซนผลงานตามหมวด
+         - หน้า "ทั้งหมด" (All): Video Editing โชว์ 6 คลิป
+           โซนอื่นโชว์แถวแรก (คอม 3 ชิ้น / แท็บเล็ต-มือถือ 2 ชิ้น) ที่เหลือซ่อนไว้
+           (แก้จำนวนได้ใน style.css ค้นคำว่า "จำนวนที่โชว์ต่อโซน")
+           กด "ผลงานเพิ่มเติม" มุมซ้ายล่างของโซน → เปิดดูครบทั้งโซน
+         - เพิ่มผลงาน: คัดลอกการ์ด <article> ไปวางใน work-grid ของโซนนั้น ๆ
+           การ์ดที่อยู่บนสุดของ grid = โชว์ในหน้า All ก่อน (เอางานเด่นไว้บน)
+         - ตัวเลขจำนวนผลงานบนหัวโซน นับให้เองอัตโนมัติ
+    ====================================================== -->
 
-    <div class="work-grid">
+    <div class="work-zones">
 
-        <!-- =====================================================
-             VIDEO WORKS  (data-category="video")
-             GRAPHIC WORKS (data-category="graphic")
-             ใส่รูปของคุณ: เปลี่ยนชื่อไฟล์ใน src ให้ตรงกับรูปที่วางในโฟลเดอร์เดียวกับ index.html
-             อยากเพิ่มอีก: คัดลอกการ์ด <article> ทั้งก้อนไปวางต่อได้เลย
-        ====================================================== -->
+        <!-- ===== โซน 1: VIDEO EDITING (data-category="video") ===== -->
 
-        <article class="work-card spot" data-category="video">
+        <div class="work-zone" data-zone="video">
 
-            <div class="video-container">
+            <div class="zone-head">
+                <span class="zone-index" aria-hidden="true">01</span>
+                <h3 class="zone-title" data-lo="ຕັດຕໍ່ວິດີໂອ">Video Editing</h3>
+                <span class="zone-line" aria-hidden="true"></span>
+                <span class="zone-count"><span data-lo="ຜົນງານ">Works</span> <b>6</b></span>
+            </div>
 
-                <video
-                    src="clip1.mp4"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                </video>
+            <div class="work-grid">
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip1.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Loveza</h3>
+
+                    </div>
+
+                    <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7658305655308061970"
+                       target="_blank" rel="noopener"
+                       aria-label="Watch Loveza on TikTok" data-lo-aria-label="ເບິ່ງ Loveza ໃນ TikTok"></a>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip2.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>GAGA Milktea</h3>
+
+                    </div>
+
+                    <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7676302103035333895"
+                       target="_blank" rel="noopener"
+                       aria-label="Watch GAGA Milktea on TikTok" data-lo-aria-label="ເບິ່ງ GAGA Milktea ໃນ TikTok"></a>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip3.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>MR.SELECTION</h3>
+
+                    </div>
+
+                    <a class="work-link" href="https://www.tiktok.com/@mr.selection659/video/7680206340836412679"
+                       target="_blank" rel="noopener"
+                       aria-label="Watch MR.SELECTION on TikTok" data-lo-aria-label="ເບິ່ງ MR.SELECTION ໃນ TikTok"></a>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip4.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>The sunset poolvilla vangvieng</h3>
+
+                    </div>
+
+                    <a class="work-link" href="https://www.tiktok.com/@thesunsetpoolvilla/video/7686782673888513301"
+                       target="_blank" rel="noopener"
+                       aria-label="Watch The sunset poolvilla vangvieng on TikTok" data-lo-aria-label="ເບິ່ງ The sunset poolvilla vangvieng ໃນ TikTok"></a>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip5.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>BUS</h3>
+
+                    </div>
+
+                    <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7679735900485520658"
+                       target="_blank" rel="noopener"
+                       aria-label="Watch BUS on TikTok" data-lo-aria-label="ເບິ່ງ BUS ໃນ TikTok"></a>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip6.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Homestay ພູເກົ້ານາງ</h3>
+
+                    </div>
+
+                    <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7667599310917242119"
+                       target="_blank" rel="noopener"
+                       aria-label="Watch Homestay ພູເກົ້ານາງ on TikTok" data-lo-aria-label="ເບິ່ງ Homestay ພູເກົ້ານາງ ໃນ TikTok"></a>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip7.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Bonchon</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip8.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຣີວິວຮ້ານອາຫານ Back to School">Back to School Food Review</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip9.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>XAPA</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip10.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຄຳ ສົມສະໄໝ">Somsamai Jewelry</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip11.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>DVP Language Center #1</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip12.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>DVP Language Center #2</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip13.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ປ່ອຍເຮືອແພ ຕິດແມ່ນ້ຳ">Riverside Raft for Sale</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip14.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>AVANI+</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip15.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Dee Light</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip16.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>GAGA Grand Opening</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip17.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ບໍລິການສັ່ງເຄື່ອງໄທ-ລາວ #1">Thai–Lao Shopping #1</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip18.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ບໍລິການສັ່ງເຄື່ອງໄທ-ລາວ #2">Thai–Lao Shopping #2</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip19.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ທ່ຽວໄຫວ້ພະພິຄະເນດ">Ganesha Shrine Trip</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip20.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Colgate Optic White Purple</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip21.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Lego Art Toy Shop #1</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip22.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Lego Art Toy Shop #2</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip23.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="Before &amp; After — ປ່ຽນມຸມມອງ ປ່ຽນມຸມເມືອງ">Before &amp; After — Change the View, Change the City</h3>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="video">
+
+                    <div class="video-container">
+
+                        <video
+                            src="clip24.mp4"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata">
+                        </video>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ກອງປະຊຸມປະຈຳປີ ຫວຍ ກ໊ອກກ໊ອກ 2025">KOKKOK LTRY Annual Meeting 2025</h3>
+
+                    </div>
+
+                </article>
 
             </div>
 
-            <div class="work-info">
+            <div class="zone-foot">
+                <button class="zone-more" type="button">
+                    <span class="zone-more-open" data-lo="ຜົນງານເພີ່ມເຕີມ">More works</span>
+                    <span class="zone-more-back" data-lo="ກັບໄປເບິ່ງທັງໝົດ">Back to all works</span>
+                </button>
+            </div>
 
-                <h3>Loveza</h3>
+        </div>
+
+
+        <!-- ===== โซน 2: GRAPHIC DESIGN (data-category="graphic") ===== -->
+
+        <div class="work-zone" data-zone="graphic">
+
+            <div class="zone-head">
+                <span class="zone-index" aria-hidden="true">02</span>
+                <h3 class="zone-title" data-lo="ອອກແບບ Graphic">Graphic Design</h3>
+                <span class="zone-line" aria-hidden="true"></span>
+                <span class="zone-count"><span data-lo="ຜົນງານ">Works</span> <b>3</b></span>
+            </div>
+
+            <div class="work-grid">
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic1.jpg"
+                             alt="KOKKOK LTRY charity poster"
+                             data-lo-alt="ໂປສເຕີ ຫວຍ ກ໊ອກກ໊ອກ ມອບໃຫ້"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>KOKKOK LTRY</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic2.jpg"
+                             alt="Makame Phou Hua Lom trip poster"
+                             data-lo-alt="ໂປສເຕີ ມາກະເມ ທຣິບພູຫົວໂລ້ນ ບ້ານອ່າວ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ມາກະເມ · ທຣິບພູຫົວໂລ້ນ">Makame · Phou Hua Lom Trip</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <!-- รูปจัตุรัส 1:1 → ใช้ image-contain โชว์ครบทั้งรูป ไม่โดนครอป
+                         (รูปแรกเป็นพื้นหลังเบลอ ต้องเป็นไฟล์เดียวกับรูปจริง) -->
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic3.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic3.jpg"
+                             alt="Nouphueak Pharmacy That Luang Festival poster"
+                             data-lo-alt="ໂປສເຕີ ຮ້ານຂາຍຢາໜູເຜືອກ ບຸນທາດຫຼວງ"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ">Nouphueak Pharmacy</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic4.jpg"
+                             alt="KOKKOK LTRY · Multiplier Promotion — poster design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · ໂປຣໂມຊັ່ນ x ຄູນ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · ໂປຣໂມຊັ່ນ x ຄູນ">KOKKOK LTRY · Multiplier Promotion</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic5.jpg"
+                             alt="KOKKOK LTRY · Point Back 10% — poster design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · Point Back 10%"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · Point Back 10%">KOKKOK LTRY · Point Back 10%</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic6.jpg"
+                             alt="KOKKOK LTRY · Lao New Year Greeting — poster design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · ອວຍພອນປີໃໝ່ລາວ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · ອວຍພອນປີໃໝ່ລາວ">KOKKOK LTRY · Lao New Year Greeting</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic7.jpg"
+                             alt="KOKKOK LTRY · Holiday Closure Notice — poster design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · ແຈ້ງການປິດໃຫ້ບໍລິການ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · ແຈ້ງການປິດໃຫ້ບໍລິການ">KOKKOK LTRY · Holiday Closure Notice</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic8.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic8.jpg"
+                             alt="KOKKOK LTRY · Egg Giveaway — poster design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · ແຈກໄຂ່ມື້ເລກອອກ"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · ແຈກໄຂ່ມື້ເລກອອກ">KOKKOK LTRY · Egg Giveaway</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic9.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic9.jpg"
+                             alt="KOKKOK LTRY · Prize Redemption Point — sticker design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · ຈຸດຂຶ້ນເງິນລາງວັນ"
+                             width="842" height="1191"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · ຈຸດຂຶ້ນເງິນລາງວັນ">KOKKOK LTRY · Prize Redemption Point</h3>
+                        <p data-lo="ອອກແບບ Graphic / STICKER">GRAPHIC DESIGN / STICKER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic10.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic10.jpg"
+                             alt="KOKKOK LTRY · Elevator Door — elevator wrap design"
+                             data-lo-alt="ຫວຍ ກ໊ອກກ໊ອກ · ປ້າຍໜ້າລິບ"
+                             width="565" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຫວຍ ກ໊ອກກ໊ອກ · ປ້າຍໜ້າລິບ">KOKKOK LTRY · Elevator Door</h3>
+                        <p data-lo="ອອກແບບ Graphic / ELEVATOR WRAP">GRAPHIC DESIGN / ELEVATOR WRAP</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic11.jpg"
+                             alt="Makame · Phou Hua Lom Package — poster design"
+                             data-lo-alt="ມາກະເມ · ແພັກເກັດພູຫົວໂລ້ນ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ມາກະເມ · ແພັກເກັດພູຫົວໂລ້ນ">Makame · Phou Hua Lom Package</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic12.jpg"
+                             alt="Homestay Phou Kao Nang Trip — poster design"
+                             data-lo-alt="ທຣິບໂຮມສະເຕ ບ້ານພູເກົ້ານາງ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ທຣິບໂຮມສະເຕ ບ້ານພູເກົ້ານາງ">Homestay Phou Kao Nang Trip</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container">
+
+                        <img src="graphic13.jpg"
+                             alt="Homestay Phou Kao Nang Package — poster design"
+                             data-lo-alt="ແພັກເກັດໂຮມສະເຕ ບ້ານພູເກົ້ານາງ"
+                             width="1080" height="1350"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ແພັກເກັດໂຮມສະເຕ ບ້ານພູເກົ້ານາງ">Homestay Phou Kao Nang Package</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic14.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic14.jpg"
+                             alt="PS SURF · New Year Sale 70% — poster design"
+                             data-lo-alt="PS SURF · New Year Sale 70%"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>PS SURF · New Year Sale 70%</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic15.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic15.jpg"
+                             alt="PS SURF · New Year Promotion #1 — poster design"
+                             data-lo-alt="PS SURF · New Year Promotion #1"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>PS SURF · New Year Promotion #1</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic16.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic16.jpg"
+                             alt="PS SURF · New Year Promotion #2 — poster design"
+                             data-lo-alt="PS SURF · New Year Promotion #2"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>PS SURF · New Year Promotion #2</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic17.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic17.jpg"
+                             alt="PS SURF · New Year Promotion #3 — poster design"
+                             data-lo-alt="PS SURF · New Year Promotion #3"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>PS SURF · New Year Promotion #3</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic18.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic18.jpg"
+                             alt="Nouphueak Pharmacy · Candiderm — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · Candiderm"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · Candiderm">Nouphueak Pharmacy · Candiderm</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic19.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic19.jpg"
+                             alt="Nouphueak Pharmacy · KA Lip Care — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · KA Lip Care"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · KA Lip Care">Nouphueak Pharmacy · KA Lip Care</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic20.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic20.jpg"
+                             alt="Nouphueak Pharmacy · Asepso Soap — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · ສະບູ Asepso"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · ສະບູ Asepso">Nouphueak Pharmacy · Asepso Soap</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic21.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic21.jpg"
+                             alt="Nouphueak Pharmacy · Tiffyrub — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · Tiffyrub"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · Tiffyrub">Nouphueak Pharmacy · Tiffyrub</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic22.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic22.jpg"
+                             alt="Nouphueak Pharmacy · Polka — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · Polka"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · Polka">Nouphueak Pharmacy · Polka</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic23.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic23.jpg"
+                             alt="Nouphueak Pharmacy · Equal Classic — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · Equal Classic"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · Equal Classic">Nouphueak Pharmacy · Equal Classic</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic24.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic24.jpg"
+                             alt="Nouphueak Pharmacy · Coconut Oil — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · ນ້ຳມັນໝາກພ້າວ"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · ນ້ຳມັນໝາກພ້າວ">Nouphueak Pharmacy · Coconut Oil</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic25.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic25.jpg"
+                             alt="Nouphueak Pharmacy · Polident — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · Polident"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · Polident">Nouphueak Pharmacy · Polident</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic26.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic26.jpg"
+                             alt="Nouphueak Pharmacy · Berocca — poster design"
+                             data-lo-alt="ຮ້ານຂາຍຢາໜູເຜືອກ · Berocca"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="ຮ້ານຂາຍຢາໜູເຜືອກ · Berocca">Nouphueak Pharmacy · Berocca</h3>
+                        <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic27.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic27.jpg"
+                             alt="ດອງແຊບນ້ອງເນີຍ — logo design"
+                             data-lo-alt="ດອງແຊບນ້ອງເນີຍ"
+                             width="1080" height="1080"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>ດອງແຊບນ້ອງເນີຍ</h3>
+                        <p data-lo="ອອກແບບ Graphic / LOGO">GRAPHIC DESIGN / LOGO</p>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card spot" data-category="graphic">
+
+                    <div class="video-container image-container image-contain">
+
+                        <img class="image-bg" src="graphic28.jpg" alt="" aria-hidden="true" loading="lazy">
+
+                        <img src="graphic28.jpg"
+                             alt="Small-b · Garbage Truck — vehicle wrap design"
+                             data-lo-alt="Small-b · ລາຍລົດຂີ້ເຫຍື້ອ"
+                             width="1080" height="717"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3 data-lo="Small-b · ລາຍລົດຂີ້ເຫຍື້ອ">Small-b · Garbage Truck</h3>
+                        <p data-lo="ອອກແບບ Graphic / VEHICLE WRAP">GRAPHIC DESIGN / VEHICLE WRAP</p>
+
+                    </div>
+
+                </article>
 
             </div>
 
-            <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7658305655308061970"
-               target="_blank" rel="noopener"
-               aria-label="Watch Loveza on TikTok" data-lo-aria-label="ເບິ່ງ Loveza ໃນ TikTok"></a>
+            <div class="zone-foot">
+                <button class="zone-more" type="button">
+                    <span class="zone-more-open" data-lo="ຜົນງານເພີ່ມເຕີມ">More works</span>
+                    <span class="zone-more-back" data-lo="ກັບໄປເບິ່ງທັງໝົດ">Back to all works</span>
+                </button>
+            </div>
 
-        </article>
+        </div>
 
-        <article class="work-card spot" data-category="video">
 
-            <div class="video-container">
+        <!-- ===== โซน 3: OUR SHOWS (data-category="show") — รายการของเรา =====
+             - คลิกการ์ด → เปิดหน้ารายละเอียด (<dialog> ด้านล่าง ที่ id ตรงกับ data-event) เหมือน Events
+             - ตอนนี้เป็นตัวอย่าง 3 รายการ (ชื่อ / ตาราง / เนื้อหา แก้ได้ทั้งหมด)
+             - ภาพปก: ตอนนี้เป็นปกที่ทำด้วย CSS (.show-cover) — มีโปสเตอร์จริงแล้ว
+               เปลี่ยน <div class="show-cover ...">...</div> เป็น <img src="ชื่อไฟล์.jpg" alt="..."> ได้เลย
+               (ในหน้ารายละเอียด ใส่ <img class="event-poster-bg" ...> + <img ...> แบบเดียวกับ Events)
+             - เพิ่มรายการใหม่: คัดลอก <article class="show-card"> + <dialog class="show-modal"> คู่กันไปวาง -->
 
-                <video
-                    src="clip2.mp4"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                </video>
+        <div class="work-zone" data-zone="show">
+
+            <div class="zone-head">
+                <span class="zone-index" aria-hidden="true">03</span>
+                <h3 class="zone-title" data-lo="ລາຍການຂອງພວກເຮົາ">Our Shows</h3>
+                <span class="zone-line" aria-hidden="true"></span>
+                <span class="zone-count"><span data-lo="ຜົນງານ">Works</span> <b>3</b></span>
+            </div>
+
+            <div class="work-grid">
+
+                <article class="work-card event-card show-card spot"
+                         data-category="show"
+                         data-event="show-podcast"
+                         tabindex="0"
+                         role="button"
+                         aria-haspopup="dialog"
+                         aria-label="BEHIND Talk — view details"
+                         data-lo-aria-label="BEHIND Talk — ເບິ່ງລາຍລະອຽດ">
+
+                    <div class="video-container event-container">
+
+                        <div class="show-cover show-podcast">
+                            <svg class="show-cover-art" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg>
+                            <span class="show-cover-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></span>
+                            <div class="show-cover-text">
+                                <span class="show-cover-kicker">Podcast</span>
+                                <strong class="show-cover-name">BEHIND<br>TALK</strong>
+                                <span class="show-cover-tag" data-lo="ລົມກັນແບບເປັນກັນເອງ ກັບຄຣີເອເຕີ ແລະ ຜູ້ປະກອບການລາວ">Real talk with Lao creators &amp; entrepreneurs</span>
+                            </div>
+                        </div>
+
+                        <span class="event-badge show-badge">
+                            <i aria-hidden="true"></i>
+                            <span data-lo="ໄວໆນີ້">Coming soon</span>
+                        </span>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>BEHIND Talk</h3>
+                        <p data-lo="ລາຍການ Podcast">PODCAST · TALK SHOW</p>
+                        <span class="event-more" data-lo="ເບິ່ງລາຍລະອຽດ →">View details →</span>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card event-card show-card spot"
+                         data-category="show"
+                         data-event="show-travel"
+                         tabindex="0"
+                         role="button"
+                         aria-haspopup="dialog"
+                         aria-label="BEHIND Trip — view details"
+                         data-lo-aria-label="BEHIND Trip — ເບິ່ງລາຍລະອຽດ">
+
+                    <div class="video-container event-container">
+
+                        <div class="show-cover show-travel">
+                            <svg class="show-cover-art" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3Z"/><path d="m4.5 15 3.5-2 3 2.5"/></svg>
+                            <span class="show-cover-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3Z"/><path d="m4.5 15 3.5-2 3 2.5"/></svg></span>
+                            <div class="show-cover-text">
+                                <span class="show-cover-kicker">Travel</span>
+                                <strong class="show-cover-name">BEHIND<br>TRIP</strong>
+                                <span class="show-cover-tag" data-lo="ພາທ່ຽວບ່ອນລັບໆ ກິນຂອງແຊບ ແລະ ທີ່ພັກງາມໆ ທົ່ວລາວ">Hidden spots, local food and stays across Laos</span>
+                            </div>
+                        </div>
+
+                        <span class="event-badge show-badge">
+                            <i aria-hidden="true"></i>
+                            <span data-lo="ໄວໆນີ້">Coming soon</span>
+                        </span>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>BEHIND Trip</h3>
+                        <p data-lo="ລາຍການທ່ອງທ່ຽວ">TRAVEL SHOW</p>
+                        <span class="event-more" data-lo="ເບິ່ງລາຍລະອຽດ →">View details →</span>
+
+                    </div>
+
+                </article>
+
+                <article class="work-card event-card show-card spot"
+                         data-category="show"
+                         data-event="show-vlog"
+                         tabindex="0"
+                         role="button"
+                         aria-haspopup="dialog"
+                         aria-label="BEHIND Daily — view details"
+                         data-lo-aria-label="BEHIND Daily — ເບິ່ງລາຍລະອຽດ">
+
+                    <div class="video-container event-container">
+
+                        <div class="show-cover show-vlog">
+                            <svg class="show-cover-art" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+                            <span class="show-cover-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span>
+                            <div class="show-cover-text">
+                                <span class="show-cover-kicker">Vlog · Lifestyle</span>
+                                <strong class="show-cover-name">BEHIND<br>DAILY</strong>
+                                <span class="show-cover-tag" data-lo="ຊີວິດປະຈຳວັນ ຄາເຟ່ ແຟຊັ່ນ ແລະ ເບື້ອງຫຼັງການເຮັດວຽກ">Everyday life, cafés, style and behind the scenes</span>
+                            </div>
+                        </div>
+
+                        <span class="event-badge show-badge">
+                            <i aria-hidden="true"></i>
+                            <span data-lo="ໄວໆນີ້">Coming soon</span>
+                        </span>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>BEHIND Daily</h3>
+                        <p data-lo="VLOG · ການໃຊ້ຊີວິດປະຈຳວັນ">VLOG · LIFESTYLE</p>
+                        <span class="event-more" data-lo="ເບິ່ງລາຍລະອຽດ →">View details →</span>
+
+                    </div>
+
+                </article>
 
             </div>
 
-            <div class="work-info">
+            <div class="zone-foot">
+                <button class="zone-more" type="button">
+                    <span class="zone-more-open" data-lo="ຜົນງານເພີ່ມເຕີມ">More works</span>
+                    <span class="zone-more-back" data-lo="ກັບໄປເບິ່ງທັງໝົດ">Back to all works</span>
+                </button>
+            </div>
 
-                <h3>GAGA Milktea</h3>
+        </div>
+
+
+        <!-- ===== โซน 4: EVENTS (data-category="event") ===== -->
+
+        <div class="work-zone" data-zone="event">
+
+            <div class="zone-head">
+                <span class="zone-index" aria-hidden="true">04</span>
+                <h3 class="zone-title" data-lo="ອີເວັ້ນ">Events</h3>
+                <span class="zone-line" aria-hidden="true"></span>
+                <span class="zone-count"><span data-lo="ຜົນງານ">Works</span> <b>1</b></span>
+            </div>
+
+            <div class="work-grid">
+
+                <!-- =====================================================
+                     EVENTS (data-category="event") — งานที่เรากำลังจะไปถ่าย
+                     - คลิกการ์ด → เปิดหน้ารายละเอียด (<dialog> ด้านล่าง ที่ id ตรงกับ data-event)
+                     - ป้าย "อีกกี่วัน" นับถอยหลังให้เอง จาก data-event-date (ปี-เดือน-วัน)
+                       เลยวันงานแล้วจะเปลี่ยนเป็น "Covered / ຖ່າຍແລ້ວ" เอง
+                     - เพิ่มงานใหม่: คัดลอก <article class="event-card"> + <dialog> คู่กันไปวาง
+                       แล้วเปลี่ยน data-event / id / data-event-date / รูป / ข้อความ
+                ====================================================== -->
+
+                <article class="work-card event-card spot"
+                         data-category="event"
+                         data-event="event-nongkhai-2026"
+                         tabindex="0"
+                         role="button"
+                         aria-haspopup="dialog"
+                         aria-label="Nongkhai Music Festival 2026 — view details"
+                         data-lo-aria-label="Nongkhai Music Festival 2026 — ເບິ່ງລາຍລະອຽດ">
+
+                    <div class="video-container event-container">
+
+                        <img src="nong khai fest.jpg"
+                             alt="Nongkhai Music Festival 2026 poster"
+                             data-lo-alt="ໂປສເຕີ Nongkhai Music Festival 2026"
+                             loading="lazy">
+
+                        <span class="event-badge">
+                            <i aria-hidden="true"></i>
+                            <span class="event-upcoming" data-lo="ກຳລັງຈະມາ">Upcoming</span>
+                            <span class="event-countdown" data-event-date="2026-11-14"></span>
+                        </span>
+
+                        <span class="event-date" aria-hidden="true">
+                            <b>14</b>
+                            <span data-lo="ພະຈິກ">Nov</span>
+                            <small>2026</small>
+                        </span>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <h3>Nongkhai Music Festival 2026</h3>
+                        <p data-lo="ອີເວັ້ນ · ຖ່າຍຣີວິວ ແລະ ໂປຣໂມດ">EVENT · REVIEW &amp; PROMO SHOOT</p>
+                        <span class="event-more" data-lo="ເບິ່ງລາຍລະອຽດ →">View details →</span>
+
+                    </div>
+
+                </article>
 
             </div>
 
-            <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7676302103035333895"
-               target="_blank" rel="noopener"
-               aria-label="Watch GAGA Milktea on TikTok" data-lo-aria-label="ເບິ່ງ GAGA Milktea ໃນ TikTok"></a>
-
-        </article>
-
-        <article class="work-card spot" data-category="video">
-
-            <div class="video-container">
-
-                <video
-                    src="clip3.mp4"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                </video>
-
+            <div class="zone-foot">
+                <button class="zone-more" type="button">
+                    <span class="zone-more-open" data-lo="ຜົນງານເພີ່ມເຕີມ">More works</span>
+                    <span class="zone-more-back" data-lo="ກັບໄປເບິ່ງທັງໝົດ">Back to all works</span>
+                </button>
             </div>
 
-            <div class="work-info">
-
-                <h3>MR.SELECTION</h3>
-
-            </div>
-
-            <a class="work-link" href="https://www.tiktok.com/@mr.selection659/video/7680206340836412679"
-               target="_blank" rel="noopener"
-               aria-label="Watch MR.SELECTION on TikTok" data-lo-aria-label="ເບິ່ງ MR.SELECTION ໃນ TikTok"></a>
-
-        </article>
-
-        <article class="work-card spot" data-category="video">
-
-            <div class="video-container">
-
-                <video
-                    src="clip4.mp4"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                </video>
-
-            </div>
-
-            <div class="work-info">
-
-                <h3>The sunset poolvilla vangvieng</h3>
-
-            </div>
-
-            <a class="work-link" href="https://www.tiktok.com/@thesunsetpoolvilla/video/7686782673888513301"
-               target="_blank" rel="noopener"
-               aria-label="Watch The sunset poolvilla vangvieng on TikTok" data-lo-aria-label="ເບິ່ງ The sunset poolvilla vangvieng ໃນ TikTok"></a>
-
-        </article>
-
-        <article class="work-card spot" data-category="video">
-
-            <div class="video-container">
-
-                <video
-                    src="clip5.mp4"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                </video>
-
-            </div>
-
-            <div class="work-info">
-
-                <h3>BUS</h3>
-
-            </div>
-
-            <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7679735900485520658"
-               target="_blank" rel="noopener"
-               aria-label="Watch BUS on TikTok" data-lo-aria-label="ເບິ່ງ BUS ໃນ TikTok"></a>
-
-        </article>
-
-        <article class="work-card spot" data-category="video">
-
-            <div class="video-container">
-
-                <video
-                    src="clip6.mp4"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                </video>
-
-            </div>
-
-            <div class="work-info">
-
-                <h3>Homestay ພູເກົ້ານາງ</h3>
-
-            </div>
-
-            <a class="work-link" href="https://www.tiktok.com/@thaiyvalentine/video/7667599310917242119"
-               target="_blank" rel="noopener"
-               aria-label="Watch Homestay ພູເກົ້ານາງ on TikTok" data-lo-aria-label="ເບິ່ງ Homestay ພູເກົ້ານາງ ໃນ TikTok"></a>
-
-        </article>
-
-        <article class="work-card spot" data-category="graphic">
-
-            <div class="video-container image-container">
-
-                <img src="graphic1.jpg"
-                     alt="Graphic design work 01"
-                     data-lo-alt="ຜົນງານອອກແບບ Graphic 01"
-                     loading="lazy">
-
-            </div>
-
-            <div class="work-info">
-
-                <h3 data-lo="ຊື່ໂປຣເຈັກ 07">Project 07</h3>
-                <p data-lo="ອອກແບບ Graphic / POSTER">GRAPHIC DESIGN / POSTER</p>
-
-            </div>
-
-        </article>
-
-        <article class="work-card spot" data-category="graphic">
-
-            <div class="video-container image-container">
-
-                <img src="graphic2.jpg"
-                     alt="Graphic design work 02"
-                     data-lo-alt="ຜົນງານອອກແບບ Graphic 02"
-                     loading="lazy">
-
-            </div>
-
-            <div class="work-info">
-
-                <h3 data-lo="ຊື່ໂປຣເຈັກ 08">Project 08</h3>
-                <p data-lo="ອອກແບບ Graphic / BANNER">GRAPHIC DESIGN / BANNER</p>
-
-            </div>
-
-        </article>
-
-        <article class="work-card spot" data-category="graphic">
-
-            <div class="video-container image-container">
-
-                <img src="graphic3.jpg"
-                     alt="Graphic design work 03"
-                     data-lo-alt="ຜົນງານອອກແບບ Graphic 03"
-                     loading="lazy">
-
-            </div>
-
-            <div class="work-info">
-
-                <h3 data-lo="ຊື່ໂປຣເຈັກ 09">Project 09</h3>
-                <p data-lo="ອອກແບບ Graphic / LOGO">GRAPHIC DESIGN / LOGO</p>
-
-            </div>
-
-        </article>
-
-
-        <!-- =====================================================
-             EVENTS (data-category="event") — งานที่เรากำลังจะไปถ่าย
-             - คลิกการ์ด → เปิดหน้ารายละเอียด (<dialog> ด้านล่าง ที่ id ตรงกับ data-event)
-             - ป้าย "อีกกี่วัน" นับถอยหลังให้เอง จาก data-event-date (ปี-เดือน-วัน)
-               เลยวันงานแล้วจะเปลี่ยนเป็น "Covered / ຖ່າຍແລ້ວ" เอง
-             - เพิ่มงานใหม่: คัดลอก <article class="event-card"> + <dialog> คู่กันไปวาง
-               แล้วเปลี่ยน data-event / id / data-event-date / รูป / ข้อความ
-        ====================================================== -->
-
-        <article class="work-card event-card spot"
-                 data-category="event"
-                 data-event="event-nongkhai-2026"
-                 tabindex="0"
-                 role="button"
-                 aria-haspopup="dialog"
-                 aria-label="Nongkhai Music Festival 2026 — view details"
-                 data-lo-aria-label="Nongkhai Music Festival 2026 — ເບິ່ງລາຍລະອຽດ">
-
-            <div class="video-container event-container">
-
-                <img src="nong khai fest.jpg"
-                     alt="Nongkhai Music Festival 2026 poster"
-                     data-lo-alt="ໂປສເຕີ Nongkhai Music Festival 2026"
-                     loading="lazy">
-
-                <span class="event-badge">
-                    <i aria-hidden="true"></i>
-                    <span class="event-upcoming" data-lo="ກຳລັງຈະມາ">Upcoming</span>
-                    <span class="event-countdown" data-event-date="2026-11-14"></span>
-                </span>
-
-                <span class="event-date" aria-hidden="true">
-                    <b>14</b>
-                    <span data-lo="ພະຈິກ">Nov</span>
-                    <small>2026</small>
-                </span>
-
-            </div>
-
-            <div class="work-info">
-
-                <h3>Nongkhai Music Festival 2026</h3>
-                <p data-lo="ອີເວັ້ນ · ຖ່າຍຣີວິວ ແລະ ໂປຣໂມດ">EVENT · REVIEW &amp; PROMO SHOOT</p>
-                <span class="event-more" data-lo="ເບິ່ງລາຍລະອຽດ →">View details →</span>
-
-            </div>
-
-        </article>
+        </div>
 
     </div>
 
@@ -1076,6 +2265,252 @@
 
                 <div class="event-cta">
                     <p data-lo="ຢາກໃຫ້ເຮົາໄປຖ່າຍງານຂອງທ່ານບໍ?">Want us to cover your event?</p>
+                    <a href="#contact" class="button button-light" data-close data-lo="ຕິດຕໍ່ເຮົາ">Contact us</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- รายละเอียดรายการของเรา (เปิดตอนคลิกการ์ดรายการ) -->
+
+    <dialog class="event-modal show-modal" id="show-podcast" aria-labelledby="show-podcast-title">
+
+        <div class="event-modal-inner">
+
+            <button type="button" class="event-close" data-close aria-label="Close" data-lo-aria-label="ປິດ">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+
+            <div class="event-modal-poster">
+                <div class="show-cover show-podcast">
+                    <svg class="show-cover-art" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg>
+                    <span class="show-cover-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></span>
+                    <div class="show-cover-text">
+                        <span class="show-cover-kicker">Podcast</span>
+                        <strong class="show-cover-name">BEHIND<br>TALK</strong>
+                        <span class="show-cover-tag" data-lo="ລົມກັນແບບເປັນກັນເອງ ກັບຄຣີເອເຕີ ແລະ ຜູ້ປະກອບການລາວ">Real talk with Lao creators &amp; entrepreneurs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-modal-body">
+
+                <span class="event-badge show-badge">
+                    <i aria-hidden="true"></i>
+                    <span data-lo="ໄວໆນີ້">Coming soon</span>
+                </span>
+
+                <h3 id="show-podcast-title">BEHIND Talk</h3>
+
+                <ul class="event-facts">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                        <span data-lo="ທຸກວັນສຸກ · 20:00 ໂມງ">Every Friday · 8:00 PM</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8Z"/></svg>
+                        <span>YouTube · Facebook · Spotify</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        <span data-lo="45–60 ນາທີ ຕໍ່ຕອນ">45–60 min per episode</span>
+                    </li>
+                </ul>
+
+                <p class="event-intro"
+                   data-lo="ລາຍການລົມກັນແບບສະບາຍໆ ທີ່ເຮົາຊວນຄຣີເອເຕີ, ເຈົ້າຂອງທຸລະກິດ ແລະ ຄົນທີ່ມີເລື່ອງລາວໜ້າສົນໃຈ ມານັ່ງເລົ່າ ຕັ້ງແຕ່ຈຸດເລີ່ມຕົ້ນ ຈົນເຖິງບົດຮຽນທີ່ໄດ້ຮັບ.">
+                    A relaxed talk show where we sit down with Lao creators, business owners and people with stories worth hearing, from how they started to what they've learned along the way.
+                </p>
+
+                <p class="event-label" data-lo="ໃນລາຍການມີຫຍັງແດ່">What's in the show</p>
+
+                <ul class="event-plan">
+                    <li>
+                        <b data-lo="ສຳພາດແຂກຮັບເຊີນ">Guest interview</b>
+                        <span data-lo="ແຂກ 1 ທ່ານ ກັບການລົມແບບເປີດໃຈ.">One guest, one honest conversation.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ເບື້ອງຫຼັງທຸລະກິດ">Behind the business</b>
+                        <span data-lo="ເລີ່ມຕົ້ນແນວໃດ, ອັນໃດໄດ້ຜົນ ອັນໃດບໍ່ໄດ້ຜົນ.">How they started, what worked and what didn't.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ຖາມໄວ ຕອບໄວ">Quick-fire Q&amp;A</b>
+                        <span data-lo="ຄຳຖາມສັ້ນໆ ມ່ວນໆ ປິດທ້າຍທຸກຕອນ.">Fun rapid questions to close each episode.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ຄລິບສັ້ນ">Short clips</b>
+                        <span data-lo="ຕັດຊ່ວງເດັດເປັນຄລິບສັ້ນ ສຳລັບ TikTok ແລະ Reels.">The best moments cut for TikTok and Reels.</span>
+                    </li>
+                </ul>
+
+                <div class="event-cta">
+                    <p data-lo="ຢາກມາເປັນແຂກ ຫຼື ສະປອນເຊີລາຍການບໍ?">Want to be a guest or sponsor the show?</p>
+                    <a href="#contact" class="button button-light" data-close data-lo="ຕິດຕໍ່ເຮົາ">Contact us</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+    <dialog class="event-modal show-modal" id="show-travel" aria-labelledby="show-travel-title">
+
+        <div class="event-modal-inner">
+
+            <button type="button" class="event-close" data-close aria-label="Close" data-lo-aria-label="ປິດ">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+
+            <div class="event-modal-poster">
+                <div class="show-cover show-travel">
+                    <svg class="show-cover-art" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3Z"/><path d="m4.5 15 3.5-2 3 2.5"/></svg>
+                    <span class="show-cover-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3Z"/><path d="m4.5 15 3.5-2 3 2.5"/></svg></span>
+                    <div class="show-cover-text">
+                        <span class="show-cover-kicker">Travel</span>
+                        <strong class="show-cover-name">BEHIND<br>TRIP</strong>
+                        <span class="show-cover-tag" data-lo="ພາທ່ຽວບ່ອນລັບໆ ກິນຂອງແຊບ ແລະ ທີ່ພັກງາມໆ ທົ່ວລາວ">Hidden spots, local food and stays across Laos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-modal-body">
+
+                <span class="event-badge show-badge">
+                    <i aria-hidden="true"></i>
+                    <span data-lo="ໄວໆນີ້">Coming soon</span>
+                </span>
+
+                <h3 id="show-travel-title">BEHIND Trip</h3>
+
+                <ul class="event-facts">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                        <span data-lo="ຕອນໃໝ່ທຸກ 2 ອາທິດ">New episode every 2 weeks</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8Z"/></svg>
+                        <span>YouTube · Facebook · TikTok</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span data-lo="ທົ່ວປະເທດລາວ">Across Laos</span>
+                    </li>
+                </ul>
+
+                <p class="event-intro"
+                   data-lo="ເຮົາແບກກ້ອງ ແລະ ໂດຣນອອກເດີນທາງ ໄປຄົ້ນຫາສະຖານທີ່ໜ້າທ່ຽວໃນລາວ ທັງພູ, ແມ່ນ້ຳ, ເມືອງນ້ອຍໆ, ອາຫານພື້ນເມືອງ ແລະ ຜູ້ຄົນທີ່ເຮັດໃຫ້ແຕ່ລະບ່ອນພິເສດ.">
+                    We pack the cameras and the drone and head out to find places worth visiting in Laos: mountains, rivers, small towns, local food and the people who make each place special.
+                </p>
+
+                <p class="event-label" data-lo="ໃນລາຍການມີຫຍັງແດ່">What's in the show</p>
+
+                <ul class="event-plan">
+                    <li>
+                        <b data-lo="ແນະນຳສະຖານທີ່">Destination guide</b>
+                        <span data-lo="ໄປແນວໃດ, ໄປຊ່ວງໃດດີ ແລະ ມີຫຍັງໃຫ້ເບິ່ງ.">How to get there, when to go and what to see.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ອາຫານພື້ນເມືອງ">Local food</b>
+                        <span data-lo="ເມນູທີ່ບໍ່ຄວນພາດ.">The dishes you shouldn't miss.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ທີ່ພັກ">Where to stay</b>
+                        <span data-lo="ໂຮມສະເຕ, ຣີສອດ ແລະ ລານກາງເຕັ້ນ.">Homestays, resorts and camping spots.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ມຸມສູງຈາກໂດຣນ">Drone views</b>
+                        <span data-lo="ພາບມຸມກວ້າງຈາກທາງອາກາດ ທຸກສະຖານທີ່.">Wide aerial shots of every location.</span>
+                    </li>
+                </ul>
+
+                <div class="event-cta">
+                    <p data-lo="ຢາກໃຫ້ເຮົາໄປຣີວິວສະຖານທີ່ຂອງທ່ານບໍ?">Want us to feature your place?</p>
+                    <a href="#contact" class="button button-light" data-close data-lo="ຕິດຕໍ່ເຮົາ">Contact us</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+    <dialog class="event-modal show-modal" id="show-vlog" aria-labelledby="show-vlog-title">
+
+        <div class="event-modal-inner">
+
+            <button type="button" class="event-close" data-close aria-label="Close" data-lo-aria-label="ປິດ">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+
+            <div class="event-modal-poster">
+                <div class="show-cover show-vlog">
+                    <svg class="show-cover-art" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+                    <span class="show-cover-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span>
+                    <div class="show-cover-text">
+                        <span class="show-cover-kicker">Vlog · Lifestyle</span>
+                        <strong class="show-cover-name">BEHIND<br>DAILY</strong>
+                        <span class="show-cover-tag" data-lo="ຊີວິດປະຈຳວັນ ຄາເຟ່ ແຟຊັ່ນ ແລະ ເບື້ອງຫຼັງການເຮັດວຽກ">Everyday life, cafés, style and behind the scenes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-modal-body">
+
+                <span class="event-badge show-badge">
+                    <i aria-hidden="true"></i>
+                    <span data-lo="ໄວໆນີ້">Coming soon</span>
+                </span>
+
+                <h3 id="show-vlog-title">BEHIND Daily</h3>
+
+                <ul class="event-facts">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                        <span data-lo="ວລັອກໃໝ່ທຸກອາທິດ">New vlog every week</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8Z"/></svg>
+                        <span>TikTok · Instagram · YouTube</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        <span data-lo="ຄລິບສັ້ນ ແລະ ຄລິບຍາວ">Short &amp; long vlogs</span>
+                    </li>
+                </ul>
+
+                <p class="event-intro"
+                   data-lo="ວລັອກໄລຟ໌ສະໄຕລ໌ ທີ່ພາໄປເບິ່ງຊີວິດຈິງໃນແຕ່ລະມື້ ທັງຄາເຟ່ໃໝ່, ແຜນທ່ຽວທ້າຍອາທິດ, ການແຕ່ງຕົວ, ອຸປະກອນທີ່ໃຊ້ແທ້ ແລະ ເບື້ອງຫຼັງການເຮັດວຽກຂອງທີມ BEHIND.">
+                    A lifestyle vlog that follows real days: new cafés, weekend plans, outfits, the gear we actually use, and a look at how the BEHIND team works behind the camera.
+                </p>
+
+                <p class="event-label" data-lo="ໃນລາຍການມີຫຍັງແດ່">What's in the show</p>
+
+                <ul class="event-plan">
+                    <li>
+                        <b data-lo="ໜຶ່ງມື້ກັບເຮົາ">A day in the life</b>
+                        <span data-lo="ຕັ້ງແຕ່ກາເຟຕອນເຊົ້າ ຈົນເຖິງຊັອດສຸດທ້າຍຂອງມື້.">From morning coffee to the last shot of the day.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ຄາເຟ່ ແລະ ສະຖານທີ່">Cafés &amp; places</b>
+                        <span data-lo="ບ່ອນໃໝ່ໆ ທີ່ໜ້າໄປລອງ.">New spots worth checking out.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ຣີວິວ ແລະ ລອງໃຊ້">Reviews &amp; try-ons</b>
+                        <span data-lo="ສິນຄ້າ, ເຄື່ອງນຸ່ງ ແລະ ອຸປະກອນ ຣີວິວແບບຈິງໃຈ.">Products, outfits and gear, honestly reviewed.</span>
+                    </li>
+                    <li>
+                        <b data-lo="ເບື້ອງຫຼັງ BEHIND">Behind BEHIND</b>
+                        <span data-lo="ທີມເຮົາວາງແຜນ, ຖ່າຍ ແລະ ຕັດຕໍ່ແນວໃດ.">How our team plans, shoots and edits.</span>
+                    </li>
+                </ul>
+
+                <div class="event-cta">
+                    <p data-lo="ຢາກຮ່ວມງານກັບເຮົາໃນວລັອກບໍ?">Want to collaborate on a vlog?</p>
                     <a href="#contact" class="button button-light" data-close data-lo="ຕິດຕໍ່ເຮົາ">Contact us</a>
                 </div>
 
