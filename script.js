@@ -530,6 +530,8 @@ if (canHover) {
 const filters = document.querySelectorAll(".filter");
 const cards = document.querySelectorAll(".work-card");
 const filterPill = document.querySelector(".filter-pill");
+const worksSection = document.querySelector(".works");
+const zones = document.querySelectorAll(".work-zone");
 
 function movePill(button) {
 
@@ -578,32 +580,64 @@ filters.forEach(filter => {
         movePill(filter);
 
 
-        /* Filter ผลงาน */
+        /* Filter ผลงาน: All = ทุกโซน (โชว์บางส่วน) / หมวด = โซนนั้นโซนเดียว ครบทุกชิ้น
+           (จำนวนที่โชว์ในหน้า All ตั้งใน CSS ที่ .works[data-view="all"]) */
 
-        cards.forEach(card => {
+        if (worksSection) worksSection.dataset.view = category;
 
-            const cardCategory = card.dataset.category;
+        zones.forEach(zone => {
 
-            card.classList.remove("show");
-
-            if (
-                category === "all" ||
-                category === cardCategory
-            ) {
-
-                card.style.display = "";
-
-                void card.offsetWidth;   /* ให้แอนิเมชันเล่นใหม่ */
-
-                card.classList.add("show");
-
-            } else {
-
-                card.style.display = "none";
-
-            }
+            zone.hidden = !(category === "all" || zone.dataset.zone === category);
 
         });
+
+        cards.forEach(card => card.classList.remove("show"));
+
+        void document.body.offsetWidth;   /* ให้แอนิเมชันเล่นใหม่ */
+
+        cards.forEach(card => card.classList.add("show"));
+
+    });
+
+});
+
+
+/* =========================================================
+   WORK ZONES — ปุ่ม "ผลงานเพิ่มเติม" มุมซ้ายล่างของแต่ละโซน
+   - หน้า All: กด → เปิดหมวดของโซนนั้น (เห็นครบทุกชิ้น) แล้วเลื่อนขึ้นไปที่ปุ่มกรอง
+   - ในหมวด: ปุ่มกลายเป็น "กลับไปดูทั้งหมด" → กลับหน้า All แล้วเลื่อนไปที่โซนเดิม
+   - ตัวเลขจำนวนผลงานบนหัวโซน นับจากการ์ดจริง
+========================================================= */
+
+zones.forEach(zone => {
+
+    const total = zone.querySelectorAll(".work-card").length;
+    const countEl = zone.querySelector(".zone-count b");
+
+    if (countEl) countEl.textContent = total;
+
+    const more = zone.querySelector(".zone-more");
+
+    if (!more) return;
+
+    more.addEventListener("click", () => {
+
+        const showingAll = !worksSection || worksSection.dataset.view === "all";
+        const target = showingAll ? zone.dataset.zone : "all";
+        const filterButton = document.querySelector(`.filter[data-filter="${target}"]`);
+
+        if (filterButton) filterButton.click();
+
+        const scrollTarget = showingAll ? document.querySelector(".filters") : zone;
+
+        if (scrollTarget) {
+
+            scrollTarget.scrollIntoView({
+                behavior: reduceMotion ? "auto" : "smooth",
+                block: "start"
+            });
+
+        }
 
     });
 
@@ -976,7 +1010,7 @@ if (canvas && ctx) {
         ".section-description",
         ".intro-text", ".chips", ".intro-image",
         ".client",
-        ".filters", ".work-card",
+        ".filters", ".zone-head", ".work-card", ".zone-foot",
         ".service-item",
         ".about-image", ".about-content > p:not(.section-label)", ".process-step", ".about-content .text-link",
         ".cta-card",
