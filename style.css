@@ -894,9 +894,13 @@ h2 .nw {
     filter: blur(50px);
 }
 
+/* รูปแนวนอน → กรอบ 4:3 ตัดขอบนิดเดียว เห็นคนครบทั้ง 2 คน
+   (เปลี่ยนเป็นรูปแนวตั้ง: ใช้ aspect-ratio: 4 / 5 และลบ object-position) */
 .intro-image img {
-    aspect-ratio: 4 / 5;
+    height: auto;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
+    object-position: 55% 50%;
     border-radius: calc(var(--r-lg) - 10px);
 }
 
@@ -1085,6 +1089,150 @@ h2 .nw {
     color: #0a0a0a;
 }
 
+/* ---------- โซนผลงาน (แบ่งตามหมวด: วิดีโอ / กราฟิก / อีเว้นท์) ---------- */
+
+.work-zones {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(64px, 8vw, 96px);
+}
+
+.work-zone[hidden] {
+    display: none;
+}
+
+/* หัวโซน: 01  Video Editing ─────────── WORKS 6 */
+
+.zone-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-bottom: 24px;
+}
+
+.zone-index {
+    color: var(--accent-soft);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-variant-numeric: tabular-nums;
+}
+
+.zone-title {
+    font-size: clamp(20px, 2.2vw, 26px);
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.zone-line {
+    flex: 1;
+    min-width: 16px;
+    height: 1px;
+
+    background: linear-gradient(90deg, var(--line-2), var(--line));
+}
+
+.zone-count {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+
+    padding: 5px 12px;
+
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--glass);
+
+    color: var(--dim);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.zone-count b {
+    color: var(--fg);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* หน้า All: จำนวนที่โชว์ต่อโซน — ชิ้นที่เกินจะซ่อนไว้ กด "ผลงานเพิ่มเติม" ถึงจะเห็น
+   - Video Editing: 6 คลิป ทุกขนาดจอ   (เปลี่ยนเลข: n+7 = โชว์ 6, n+10 = โชว์ 9)
+   - โซนอื่น: คอม 3 ชิ้น (แท็บเล็ต/มือถือ 2 ชิ้น ดูที่ TABLET ด้านล่าง) */
+
+.works[data-view="all"] .work-zone[data-zone="video"] .work-card:nth-child(n+7),
+.works[data-view="all"] .work-zone:not([data-zone="video"]) .work-card:nth-child(n+4) {
+    display: none;
+}
+
+/* ปุ่ม "ผลงานเพิ่มเติม" มุมซ้ายล่างของโซน */
+
+.zone-foot {
+    display: flex;
+    justify-content: flex-start;
+
+    margin-top: 24px;
+}
+
+.zone-more {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 12px 22px;
+
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: var(--glass);
+
+    color: var(--fg);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: border-color 0.3s, background 0.3s;
+}
+
+.zone-more:hover {
+    border-color: #fff;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.zone-more:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.zone-more-open::after,
+.zone-more-back::before {
+    display: inline-block;
+    color: var(--accent-soft);
+    transition: transform 0.3s var(--ease);
+}
+
+.zone-more-open::after {
+    content: "→";
+    margin-left: 10px;
+}
+
+.zone-more-back::before {
+    content: "←";
+    margin-right: 10px;
+}
+
+.zone-more:hover .zone-more-open::after { transform: translateX(4px); }
+.zone-more:hover .zone-more-back::before { transform: translateX(-4px); }
+
+/* หน้า All = "ผลงานเพิ่มเติม →" / ในหมวด = "← กลับไปดูทั้งหมด" */
+
+.works[data-view="all"] .zone-more-back,
+.works:not([data-view="all"]) .zone-more-open {
+    display: none;
+}
+
 /* ---------- การ์ดผลงาน ---------- */
 
 .work-grid {
@@ -1164,6 +1312,28 @@ h2 .nw {
 
 .image-container {
     aspect-ratio: 4 / 5;
+}
+
+/* รูปที่สัดส่วนไม่ใช่ 4:5 (เช่น จัตุรัส 1:1) → โชว์ครบทั้งรูป
+   แล้วเติมช่องว่างบน-ล่างด้วยรูปเดียวกันแบบเบลอ (กรอบการ์ดยังสูงเท่ากันทั้งแถว) */
+
+.work-card .video-container.image-contain img {
+    position: relative;
+    object-fit: contain;
+}
+
+.work-card .video-container.image-contain img.image-bg {
+    position: absolute;
+    inset: 0;
+
+    object-fit: cover;
+    filter: blur(24px) brightness(0.55) saturate(1.2);
+    transform: scale(1.25);
+}
+
+.work-card:hover .video-container.image-contain img.image-bg {
+    filter: blur(24px) brightness(0.7) saturate(1.25);
+    transform: scale(1.3);
 }
 
 .work-info {
@@ -1319,6 +1489,131 @@ h2 .nw {
 .event-card:hover .event-more,
 .event-card:focus-visible .event-more {
     transform: translateX(4px);
+}
+
+
+/* ---------- การ์ดรายการของเรา (Podcast / ท่องเที่ยว / Vlog) ----------
+   ใช้การ์ด + หน้ารายละเอียดเดียวกับ Events  ส่วนนี้คือ "ปก" ที่ทำด้วย CSS
+   เปลี่ยนสีปกแต่ละรายการได้ที่ .show-podcast / .show-travel / .show-vlog */
+
+.show-cover {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    container-type: inline-size;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 7%;
+
+    color: #fff;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 28px 28px,
+        linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 28px 28px,
+        radial-gradient(circle at 18% 10%, var(--show-a) 0%, transparent 58%),
+        radial-gradient(circle at 95% 98%, var(--show-b) 0%, transparent 55%),
+        var(--show-bg);
+
+    transition: transform 0.8s var(--ease);
+}
+
+.show-podcast { --show-a: rgba(124, 108, 255, 0.85); --show-b: rgba(255, 77, 141, 0.55); --show-bg: #0c0a1c; }
+.show-travel  { --show-a: rgba(16, 185, 129, 0.75);  --show-b: rgba(14, 165, 233, 0.6);  --show-bg: #04161a; }
+.show-vlog    { --show-a: rgba(255, 138, 61, 0.85);  --show-b: rgba(255, 61, 127, 0.6);  --show-bg: #1a0a09; }
+
+.work-card:hover .show-cover {
+    transform: scale(1.04);
+}
+
+/* ไอคอนใหญ่จาง ๆ เป็นลายพื้นหลัง */
+.show-cover-art {
+    position: absolute;
+    right: -14%;
+    bottom: 14%;
+
+    width: 74%;
+    height: auto;
+
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.13);
+    stroke-width: 1.1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    transform: rotate(-8deg);
+}
+
+/* ไอคอนเล็กมุมขวาบน */
+.show-cover-chip {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.show-cover-chip svg {
+    width: 22px;
+    height: 22px;
+
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.event-modal-poster .show-cover-chip {
+    display: none;   /* หน้ารายละเอียด: มีปุ่มปิดอยู่มุมเดียวกันบนมือถือ */
+}
+
+.show-cover-text {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2.4cqw;
+}
+
+.show-cover-kicker {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: max(11px, 3.4cqw);
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.show-cover-name {
+    font-size: 15cqw;
+    font-weight: 900;
+    line-height: 0.92;
+    letter-spacing: -0.03em;
+}
+
+.show-cover-tag {
+    max-width: 90%;
+
+    color: rgba(255, 255, 255, 0.82);
+    font-size: max(12px, 3.8cqw);
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+/* ป้าย "Coming soon / ໄວໆນີ້" — จุดสีม่วงแทนจุดแดง LIVE */
+
+.show-badge i,
+.show-badge i::after {
+    background: var(--accent);
 }
 
 
@@ -2239,6 +2534,11 @@ footer p {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    /* หน้า All: โซนอื่นโชว์ 2 ชิ้น (Video Editing ยังโชว์ 6 = 3 แถว แถวละ 2) */
+    .works[data-view="all"] .work-zone:not([data-zone="video"]) .work-card:nth-child(n+3) {
+        display: none;
+    }
+
 }
 
 
@@ -2374,6 +2674,13 @@ footer p {
 
     .work-grid {
         grid-template-columns: 1fr;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    /* หัวโซน + ปุ่มผลงานเพิ่มเติม ให้กว้างเท่าคอลัมน์การ์ด (ปุ่มยังชิดซ้าย) */
+    .work-zone {
+        width: 100%;
         max-width: 340px;
         margin: 0 auto;
     }
